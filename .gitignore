@@ -1,0 +1,20 @@
+# Private competition data, caches and results
+/data/
+/cache/
+/outputs/
+/models/
+/catboost_info/
+*.csv
+*.npz
+*.gz
+*.cbm
+*.safetensors
+*.bin
+*.pt
+*.zip
+*.log
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
