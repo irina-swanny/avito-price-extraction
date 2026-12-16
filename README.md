@@ -1,4 +1,4 @@
-# Avito Data Science Bootcamp — Price Extraction
+# Avito Data Science Bootcamp — NLP + LLM
 
 Извлечение максимальной приемлемой цены покупателя из диалога на русском языке.
 
